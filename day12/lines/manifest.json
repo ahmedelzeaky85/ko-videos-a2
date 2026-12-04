@@ -1,0 +1,168 @@
+{
+ "level": "a2",
+ "day": 12,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "ko-a2-day12-s01",
+   "ko": "여보세요, 오늘 저녁 예약할 수 있어요?",
+   "ar": "ألو، ينفع أحجز النهارده بالليل؟",
+   "bytes": 27072
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "ko-a2-day12-s02",
+   "ko": "네, 몇 명이세요?",
+   "ar": "أيوه، كام فرد؟",
+   "bytes": 14784
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "ko-a2-day12-s03",
+   "ko": "다섯 명이에요.",
+   "ar": "خمس أفراد",
+   "bytes": 12288
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "ko-a2-day12-s04",
+   "ko": "몇 시쯤 오시겠어요?",
+   "ar": "هتيجوا الساعة كام؟",
+   "bytes": 14784
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "ko-a2-day12-s05",
+   "ko": "일곱 시 반쯤이요.",
+   "ar": "حوالي سبعة ونص",
+   "bytes": 13632
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "ko-a2-day12-s06",
+   "ko": "죄송하지만 일곱 시는 다 찼어요.",
+   "ar": "آسف بس سبعة كامل",
+   "bytes": 25344
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "ko-a2-day12-s07",
+   "ko": "그럼 여덟 시는 어때요?",
+   "ar": "طيب تمانية إيه رأيك؟",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "ko-a2-day12-s08",
+   "ko": "여덟 시는 됩니다.",
+   "ar": "تمانية متاح",
+   "bytes": 13824
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "ko-a2-day12-s09",
+   "ko": "창가 자리로 부탁드려요.",
+   "ar": "طرابيزة جنب الشباك لو سمحت",
+   "bytes": 17664
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "ko-a2-day12-s10",
+   "ko": "네, 준비해 드릴게요.",
+   "ar": "أيوه، هجهزها",
+   "bytes": 15744
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "ko-a2-day12-s11",
+   "ko": "아이가 한 명 있어요. 의자가 필요해요.",
+   "ar": "في طفل معانا. محتاجين كرسي",
+   "bytes": 30912
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "ko-a2-day12-s12",
+   "ko": "네, 준비하겠습니다.",
+   "ar": "أيوه، هجهزه",
+   "bytes": 15552
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "ko-a2-day12-s13",
+   "ko": "주차장이 있어요?",
+   "ar": "في باركينج؟",
+   "bytes": 12288
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "ko-a2-day12-s14",
+   "ko": "네, 건물 뒤에 있어요.",
+   "ar": "أيوه، ورا المبنى",
+   "bytes": 17088
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "ko-a2-day12-s15",
+   "ko": "예약 이름은 아흐메드예요.",
+   "ar": "الحجز باسم أحمد",
+   "bytes": 19392
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "ko-a2-day12-s16",
+   "ko": "알겠습니다. 연락처를 알려 주세요.",
+   "ar": "تمام. اديني رقمك",
+   "bytes": 22464
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "ko-a2-day12-s17",
+   "ko": "문제가 있으면 전화 주세요.",
+   "ar": "لو في مشكلة كلمني",
+   "bytes": 21312
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "ko-a2-day12-s18",
+   "ko": "네, 내일 다시 확인 전화드릴게요.",
+   "ar": "أيوه، هكلمك بكرة أأكد",
+   "bytes": 20544
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "ko-a2-day12-s19",
+   "ko": "감사합니다. 저녁에 뵙겠습니다.",
+   "ar": "شكراً. نتقابل بالليل",
+   "bytes": 22464
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "ko-a2-day12-s20",
+   "ko": "네, 기다리겠습니다.",
+   "ar": "أيوه، مستنيينك",
+   "bytes": 13632
+  }
+ ]
+}

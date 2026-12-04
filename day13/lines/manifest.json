@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "ko-a2-day13-s01",
+   "ko": "방을 구하고 있어요.",
+   "ar": "بدور على أوضة",
+   "bytes": 19008
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "ko-a2-day13-s02",
+   "ko": "어떤 집을 찾으세요?",
+   "ar": "بتدور على شقة إزاي؟",
+   "bytes": 13824
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "ko-a2-day13-s03",
+   "ko": "조용하고 밝은 집이 좋아요.",
+   "ar": "عايز مكان هادي ومضيء",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "ko-a2-day13-s04",
+   "ko": "월세가 얼마예요?",
+   "ar": "الإيجار الشهري كام؟",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "ko-a2-day13-s05",
+   "ko": "한 달에 오십만 원이에요.",
+   "ar": "خمسين ألف وون في الشهر",
+   "bytes": 16512
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "ko-a2-day13-s06",
+   "ko": "보증금은 따로 있어요.",
+   "ar": "في تأمين لوحده",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "ko-a2-day13-s07",
+   "ko": "교통이 편리해요?",
+   "ar": "المواصلات سهلة؟",
+   "bytes": 13824
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "ko-a2-day13-s08",
+   "ko": "지하철역이 가까워요.",
+   "ar": "محطة المترو قريبة",
+   "bytes": 18624
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "ko-a2-day13-s09",
+   "ko": "언제부터 살 수 있어요?",
+   "ar": "أقدر أسكن من إمتى؟",
+   "bytes": 13632
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "ko-a2-day13-s10",
+   "ko": "다음 달부터 살 수 있어요.",
+   "ar": "من الشهر الجاي",
+   "bytes": 36288
+  }
+ ]
+}
