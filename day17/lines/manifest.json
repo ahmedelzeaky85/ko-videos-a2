@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 17,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "ko-a2-day17-s01",
+   "ko": "이 영화 어땠어요?",
+   "ar": "الفيلم ده إيه رأيك فيه؟",
+   "bytes": 13824
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "ko-a2-day17-s02",
+   "ko": "제 생각에는 재미있었어요.",
+   "ar": "في رأيي كان ممتع",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "ko-a2-day17-s03",
+   "ko": "저는 조금 지루했어요.",
+   "ar": "أنا حسّيته ممل شوية",
+   "bytes": 18624
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "ko-a2-day17-s04",
+   "ko": "왜 그렇게 생각해요?",
+   "ar": "ليه بتفكر كده؟",
+   "bytes": 13824
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "ko-a2-day17-s05",
+   "ko": "이야기가 느렸어요.",
+   "ar": "القصة كانت بطيئة",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "ko-a2-day17-s06",
+   "ko": "저는 반대예요.",
+   "ar": "أنا مش موافق",
+   "bytes": 19008
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "ko-a2-day17-s07",
+   "ko": "그건 좋은 생각이에요.",
+   "ar": "دي فكرة حلوة",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "ko-a2-day17-s08",
+   "ko": "어떻게 생각하세요?",
+   "ar": "إيه رأيك؟",
+   "bytes": 14208
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "ko-a2-day17-s09",
+   "ko": "저도 같은 생각이에요.",
+   "ar": "أنا كمان رأيي كده",
+   "bytes": 15168
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "ko-a2-day17-s10",
+   "ko": "사람마다 달라요.",
+   "ar": "كل واحد وليه رأيه",
+   "bytes": 12864
+  }
+ ]
+}

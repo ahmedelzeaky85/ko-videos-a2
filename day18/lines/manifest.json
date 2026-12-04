@@ -1,0 +1,168 @@
+{
+ "level": "a2",
+ "day": 18,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "ko-a2-day18-s01",
+   "ko": "방학에 뭐 할 거예요?",
+   "ar": "هتعمل إيه في الأجازة؟",
+   "bytes": 15744
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "ko-a2-day18-s02",
+   "ko": "여행을 가고 싶어요.",
+   "ar": "عايز أسافر",
+   "bytes": 13824
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "ko-a2-day18-s03",
+   "ko": "어디에 가고 싶어요?",
+   "ar": "عايز تروح فين؟",
+   "bytes": 14592
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "ko-a2-day18-s04",
+   "ko": "제주도에 가 보고 싶어요.",
+   "ar": "عايز أروح جيجو",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "ko-a2-day18-s05",
+   "ko": "좋아요. 언제 갈 거예요?",
+   "ar": "حلو. هتروح إمتى؟",
+   "bytes": 18624
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "ko-a2-day18-s06",
+   "ko": "다음 달 초에 갈 거예요.",
+   "ar": "أول الشهر الجاي",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "ko-a2-day18-s07",
+   "ko": "비행기 표는 샀어요?",
+   "ar": "اشتريت تذكرة الطيارة؟",
+   "bytes": 14784
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "ko-a2-day18-s08",
+   "ko": "아직 안 샀어요. 비싸요.",
+   "ar": "لسه. غالية",
+   "bytes": 23232
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "ko-a2-day18-s09",
+   "ko": "일찍 사면 싸요.",
+   "ar": "لو اشتريت بدري تبقى أرخص",
+   "bytes": 15168
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "ko-a2-day18-s10",
+   "ko": "호텔도 예약해야 해요.",
+   "ar": "لازم أحجز فندق كمان",
+   "bytes": 17472
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "ko-a2-day18-s11",
+   "ko": "며칠 있을 거예요?",
+   "ar": "هتقعد كام يوم؟",
+   "bytes": 12672
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "ko-a2-day18-s12",
+   "ko": "사박 오일 있을 거예요.",
+   "ar": "هقعد أربع أو خمس أيام",
+   "bytes": 17088
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "ko-a2-day18-s13",
+   "ko": "렌터카를 빌릴 거예요?",
+   "ar": "هتأجر عربية؟",
+   "bytes": 17088
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "ko-a2-day18-s14",
+   "ko": "버스로 다닐 거예요.",
+   "ar": "هتحرك بالأتوبيس",
+   "bytes": 14784
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "ko-a2-day18-s15",
+   "ko": "뭐 보고 싶어요?",
+   "ar": "عايز تشوف إيه؟",
+   "bytes": 14208
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "ko-a2-day18-s16",
+   "ko": "바다하고 산을 보고 싶어요.",
+   "ar": "عايز أشوف البحر والجبل",
+   "bytes": 19008
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "ko-a2-day18-s17",
+   "ko": "음식도 많이 먹어 봐요.",
+   "ar": "جرّب الأكل كتير",
+   "bytes": 18624
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "ko-a2-day18-s18",
+   "ko": "물론이죠. 해산물을 좋아해요.",
+   "ar": "طبعاً. بحب السمك",
+   "bytes": 22464
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "ko-a2-day18-s19",
+   "ko": "사진 많이 찍어서 보여 주세요.",
+   "ar": "صور كتير ووريني",
+   "bytes": 21504
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "ko-a2-day18-s20",
+   "ko": "네, 꼭 보여 줄게요.",
+   "ar": "أيوه، هوريك أكيد",
+   "bytes": 13632
+  }
+ ]
+}
