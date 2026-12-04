@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "ko-a2-day16-s01",
+   "ko": "기분이 어때요?",
+   "ar": "إحساسك إيه؟",
+   "bytes": 29568
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "ko-a2-day16-s02",
+   "ko": "오늘 기분이 좋아요.",
+   "ar": "النهارده مبسوط",
+   "bytes": 13824
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "ko-a2-day16-s03",
+   "ko": "왜 기분이 좋아요?",
+   "ar": "مبسوط ليه؟",
+   "bytes": 13824
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "ko-a2-day16-s04",
+   "ko": "좋은 소식이 있어요.",
+   "ar": "عندي خبر حلو",
+   "bytes": 16704
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "ko-a2-day16-s05",
+   "ko": "저는 좀 피곤해요.",
+   "ar": "أنا تعبان شوية",
+   "bytes": 14592
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "ko-a2-day16-s06",
+   "ko": "무서워하지 마세요.",
+   "ar": "متخافش",
+   "bytes": 12672
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "ko-a2-day16-s07",
+   "ko": "정말 기뻐요.",
+   "ar": "أنا فرحان جداً",
+   "bytes": 12864
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "ko-a2-day16-s08",
+   "ko": "걱정하지 마세요. 다 잘 될 거예요.",
+   "ar": "متقلقش، كله هيبقى تمام",
+   "bytes": 24768
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "ko-a2-day16-s09",
+   "ko": "저는 슬퍼요.",
+   "ar": "أنا زعلان",
+   "bytes": 11328
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "ko-a2-day16-s10",
+   "ko": "힘내세요!",
+   "ar": "خليك قوي!",
+   "bytes": 12288
+  }
+ ]
+}
