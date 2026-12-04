@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "ko-a2-day02-s01",
+   "ko": "주말에 뭐 했어요؟",
+   "ar": "عملت إيه في الويك إند؟",
+   "bytes": 16512
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "ko-a2-day02-s02",
+   "ko": "토요일에 친구를 만났어요.",
+   "ar": "السبت قابلت صاحبي",
+   "bytes": 19392
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "ko-a2-day02-s03",
+   "ko": "같이 점심을 먹었어요.",
+   "ar": "اتغدينا مع بعض",
+   "bytes": 32448
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "ko-a2-day02-s04",
+   "ko": "오후에는 공원에 갔어요.",
+   "ar": "بعد الضهر رحنا الجنينة",
+   "bytes": 20928
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "ko-a2-day02-s05",
+   "ko": "공원에서 사진을 찍었어요.",
+   "ar": "صورت صور في الجنينة",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "ko-a2-day02-s06",
+   "ko": "저녁에는 집에서 쉬었어요.",
+   "ar": "بالليل ارتحت في البيت",
+   "bytes": 32832
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "ko-a2-day02-s07",
+   "ko": "일요일에는 청소를 했어요.",
+   "ar": "يوم الحد نضفت البيت",
+   "bytes": 23424
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "ko-a2-day02-s08",
+   "ko": "그리고 빨래도 했어요.",
+   "ar": "وكمان غسلت الهدوم",
+   "bytes": 16512
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "ko-a2-day02-s09",
+   "ko": "밤에는 책을 읽었어요.",
+   "ar": "بالليل قريت كتاب",
+   "bytes": 19584
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "ko-a2-day02-s10",
+   "ko": "아주 좋은 주말이었어요.",
+   "ar": "كان ويك إند حلو جداً",
+   "bytes": 16512
+  }
+ ]
+}

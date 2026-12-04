@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 1,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day01-line001.mp3",
+   "sentence_id": "ko-a2-day01-s01",
+   "ko": "어제 뭐 했어요؟",
+   "ar": "عملت إيه امبارح؟",
+   "bytes": 10944
+  },
+  {
+   "line": 2,
+   "file": "day01-line002.mp3",
+   "sentence_id": "ko-a2-day01-s02",
+   "ko": "어제 친구를 만났어요.",
+   "ar": "امبارح قابلت صاحبي",
+   "bytes": 16128
+  },
+  {
+   "line": 3,
+   "file": "day01-line003.mp3",
+   "sentence_id": "ko-a2-day01-s03",
+   "ko": "아침에 커피를 마셨어요.",
+   "ar": "شربت قهوة الصبح",
+   "bytes": 14592
+  },
+  {
+   "line": 4,
+   "file": "day01-line004.mp3",
+   "sentence_id": "ko-a2-day01-s04",
+   "ko": "도서관에서 공부했어요.",
+   "ar": "ذاكرت في المكتبة",
+   "bytes": 15744
+  },
+  {
+   "line": 5,
+   "file": "day01-line005.mp3",
+   "sentence_id": "ko-a2-day01-s05",
+   "ko": "영화를 봤어요. 재미있었어요.",
+   "ar": "اتفرجت على فيلم. كان ممتع",
+   "bytes": 32064
+  },
+  {
+   "line": 6,
+   "file": "day01-line006.mp3",
+   "sentence_id": "ko-a2-day01-s06",
+   "ko": "저녁에 집에 갔어요.",
+   "ar": "رُحت البيت بالليل",
+   "bytes": 19008
+  },
+  {
+   "line": 7,
+   "file": "day01-line007.mp3",
+   "sentence_id": "ko-a2-day01-s07",
+   "ko": "열두 시에 잤어요.",
+   "ar": "نمت الساعة اتناشر",
+   "bytes": 16704
+  },
+  {
+   "line": 8,
+   "file": "day01-line008.mp3",
+   "sentence_id": "ko-a2-day01-s08",
+   "ko": "오늘은 일찍 일어났어요.",
+   "ar": "النهارده صحيت بدري",
+   "bytes": 14208
+  },
+  {
+   "line": 9,
+   "file": "day01-line009.mp3",
+   "sentence_id": "ko-a2-day01-s09",
+   "ko": "어제는 날씨가 좋았어요.",
+   "ar": "امبارح الجو كان حلو",
+   "bytes": 15168
+  },
+  {
+   "line": 10,
+   "file": "day01-line010.mp3",
+   "sentence_id": "ko-a2-day01-s10",
+   "ko": "주말에 뭐 했어요؟",
+   "ar": "عملت إيه في الويك إند؟",
+   "bytes": 12288
+  }
+ ]
+}
