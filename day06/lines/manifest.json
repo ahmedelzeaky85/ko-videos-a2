@@ -1,0 +1,168 @@
+{
+ "level": "a2",
+ "day": 6,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "ko-a2-day06-s01",
+   "ko": "안녕하세요, 예약했는데요.",
+   "ar": "أهلاً، أنا عندي حجز",
+   "bytes": 19968
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "ko-a2-day06-s02",
+   "ko": "성함이 어떻게 되세요?",
+   "ar": "اسمك إيه؟",
+   "bytes": 15552
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "ko-a2-day06-s03",
+   "ko": "아흐메드 압델하미드예요.",
+   "ar": "أحمد عبد الحميد",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "ko-a2-day06-s04",
+   "ko": "네, 이틀 예약이 있네요.",
+   "ar": "أيوه، في حجز ليومين",
+   "bytes": 16128
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "ko-a2-day06-s05",
+   "ko": "조식이 포함되어 있어요?",
+   "ar": "الفطار شامل؟",
+   "bytes": 16704
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "ko-a2-day06-s06",
+   "ko": "네, 아침 일곱 시부터 아홉 시까지예요.",
+   "ar": "أيوه، من سبعة لتسعة الصبح",
+   "bytes": 27264
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "ko-a2-day06-s07",
+   "ko": "방에 와이파이가 돼요?",
+   "ar": "في واي فاي في الأوضة؟",
+   "bytes": 16704
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "ko-a2-day06-s08",
+   "ko": "네, 무료예요. 비밀번호는 여기 있어요.",
+   "ar": "أيوه، ببلاش. الباسورد هنا",
+   "bytes": 27072
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "ko-a2-day06-s09",
+   "ko": "체크아웃은 몇 시예요?",
+   "ar": "الخروج الساعة كام؟",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "ko-a2-day06-s10",
+   "ko": "열한 시까지 나가 주세요.",
+   "ar": "الخروج قبل حداشر",
+   "bytes": 16512
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "ko-a2-day06-s11",
+   "ko": "짐을 맡길 수 있어요?",
+   "ar": "ينفع أسيب الشنط؟",
+   "bytes": 17472
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "ko-a2-day06-s12",
+   "ko": "네, 오늘 오후까지 맡아 드려요.",
+   "ar": "أيوه، لحد بعد الضهر",
+   "bytes": 22272
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "ko-a2-day06-s13",
+   "ko": "엘리베이터가 어디에 있어요?",
+   "ar": "الأسانسير فين؟",
+   "bytes": 19584
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "ko-a2-day06-s14",
+   "ko": "저쪽에 있어요.",
+   "ar": "هناك",
+   "bytes": 11904
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "ko-a2-day06-s15",
+   "ko": "방이 조용해요?",
+   "ar": "الأوضة هادية؟",
+   "bytes": 15168
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "ko-a2-day06-s16",
+   "ko": "네, 이 층은 아주 조용해요.",
+   "ar": "أيوه، الدور ده هادي جداً",
+   "bytes": 23424
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "ko-a2-day06-s17",
+   "ko": "아침에 방 청소를 해 주세요.",
+   "ar": "نظفوا الأوضة الصبح لو سمحت",
+   "bytes": 20544
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "ko-a2-day06-s18",
+   "ko": "네, 열 시쯤 해 드릴게요.",
+   "ar": "أيوه، حوالي العشرة",
+   "bytes": 17472
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "ko-a2-day06-s19",
+   "ko": "감사합니다. 잘 지내다 갈게요.",
+   "ar": "شكراً. هقعد كويس",
+   "bytes": 23808
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "ko-a2-day06-s20",
+   "ko": "편히 쉬세요.",
+   "ar": "ارتاح",
+   "bytes": 11904
+  }
+ ]
+}

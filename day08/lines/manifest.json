@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ko-a2-day08-s01",
+   "ko": "실례합니다, 역이 어디에 있어요?",
+   "ar": "لو سمحت، المحطة فين؟",
+   "bytes": 26688
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ko-a2-day08-s02",
+   "ko": "쭉 가다가 오른쪽으로 가세요.",
+   "ar": "امشي على طول وبعدين خُد يمين",
+   "bytes": 20352
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ko-a2-day08-s03",
+   "ko": "여기에서 멀어요?",
+   "ar": "بعيدة من هنا؟",
+   "bytes": 24768
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ko-a2-day08-s04",
+   "ko": "아니요, 걸어서 십 분쯤 걸려요.",
+   "ar": "لأ، حوالي عشر دقايق مشي",
+   "bytes": 22464
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ko-a2-day08-s05",
+   "ko": "버스를 타야 해요?",
+   "ar": "لازم أركب أتوبيس؟",
+   "bytes": 12672
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ko-a2-day08-s06",
+   "ko": "네, 이 번 버스를 타세요.",
+   "ar": "أيوه، اركب الأتوبيس ده",
+   "bytes": 20544
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ko-a2-day08-s07",
+   "ko": "몇 번에서 내려요?",
+   "ar": "أنزل في محطة رقم كام؟",
+   "bytes": 12288
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ko-a2-day08-s08",
+   "ko": "세 번째 정류장에서 내리세요.",
+   "ar": "انزل في المحطة التالتة",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ko-a2-day08-s09",
+   "ko": "길을 잃었어요.",
+   "ar": "أنا تايه",
+   "bytes": 20928
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ko-a2-day08-s10",
+   "ko": "지도로 보여 주시겠어요?",
+   "ar": "ممكن توريني على الخريطة؟",
+   "bytes": 20928
+  }
+ ]
+}
