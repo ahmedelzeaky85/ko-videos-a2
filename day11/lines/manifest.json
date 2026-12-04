@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "ko-a2-day11-s01",
+   "ko": "어디가 아프세요?",
+   "ar": "في إيه؟",
+   "bytes": 13632
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "ko-a2-day11-s02",
+   "ko": "머리가 아프고 열이 나요.",
+   "ar": "عندي صداع وحرارة",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "ko-a2-day11-s03",
+   "ko": "언제부터 아팠어요?",
+   "ar": "من إمتى وأنت تعبان؟",
+   "bytes": 12864
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "ko-a2-day11-s04",
+   "ko": "이틀 전부터 아팠어요.",
+   "ar": "من يومين",
+   "bytes": 13248
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "ko-a2-day11-s05",
+   "ko": "약을 먹었어요?",
+   "ar": "خدت دوا؟",
+   "bytes": 11904
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "ko-a2-day11-s06",
+   "ko": "네, 먹었는데 안 나아요.",
+   "ar": "أيوه، بس محستش بتحسن",
+   "bytes": 25344
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "ko-a2-day11-s07",
+   "ko": "감기예요. 걱정하지 마세요.",
+   "ar": "عندك برد. متقلقش",
+   "bytes": 24192
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "ko-a2-day11-s08",
+   "ko": "이 약을 하루에 세 번 드세요.",
+   "ar": "خد الدوا ده تلات مرات في اليوم",
+   "bytes": 24384
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "ko-a2-day11-s09",
+   "ko": "물을 많이 마시세요.",
+   "ar": "اشرب ميه كتير",
+   "bytes": 18432
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "ko-a2-day11-s10",
+   "ko": "빨리 나으세요.",
+   "ar": "ألف سلامة",
+   "bytes": 10752
+  }
+ ]
+}

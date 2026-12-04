@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ko-a2-day09-s01",
+   "ko": "이거 다른 사이즈로 바꿀 수 있어요?",
+   "ar": "ينفع أغير ده لمقاس تاني؟",
+   "bytes": 26112
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ko-a2-day09-s02",
+   "ko": "영수증이 있으세요?",
+   "ar": "معاك الفاتورة؟",
+   "bytes": 13632
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ko-a2-day09-s03",
+   "ko": "네, 여기 있어요.",
+   "ar": "أيوه، اتفضل",
+   "bytes": 14784
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ko-a2-day09-s04",
+   "ko": "언제까지 바꿀 수 있어요?",
+   "ar": "لغاية إمتى ينفع التغيير؟",
+   "bytes": 17088
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ko-a2-day09-s05",
+   "ko": "일주일 안에 바꿀 수 있어요.",
+   "ar": "ينفع التغيير في خلال أسبوع",
+   "bytes": 20352
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ko-a2-day09-s06",
+   "ko": "이건 환불이 안 돼요.",
+   "ar": "ده مش بيرجع فلوسه",
+   "bytes": 20928
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ko-a2-day09-s07",
+   "ko": "세일 중이라서 싸게 샀어요.",
+   "ar": "اشتريته رخيص عشان في خصم",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ko-a2-day09-s08",
+   "ko": "카드로 계산해 주세요.",
+   "ar": "احسب بالكارت لو سمحت",
+   "bytes": 14592
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ko-a2-day09-s09",
+   "ko": "봉투 하나 더 주세요.",
+   "ar": "إديني كيس كمان",
+   "bytes": 16128
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ko-a2-day09-s10",
+   "ko": "다음에 또 올게요.",
+   "ar": "هاجي تاني المرة الجاية",
+   "bytes": 12672
+  }
+ ]
+}
