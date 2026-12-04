@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "ko-a2-day19-s01",
+   "ko": "메뉴 좀 주세요.",
+   "ar": "المنيو لو سمحت",
+   "bytes": 13824
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "ko-a2-day19-s02",
+   "ko": "뭐 드시겠어요?",
+   "ar": "هتاكل إيه؟",
+   "bytes": 13824
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "ko-a2-day19-s03",
+   "ko": "이거 뭐예요?",
+   "ar": "ده إيه؟",
+   "bytes": 10944
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "ko-a2-day19-s04",
+   "ko": "매워요?",
+   "ar": "حار؟",
+   "bytes": 9984
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "ko-a2-day19-s05",
+   "ko": "조금 매워요.",
+   "ar": "حار شوية",
+   "bytes": 11712
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "ko-a2-day19-s06",
+   "ko": "안 맵게 해 주세요.",
+   "ar": "خليه مش حار",
+   "bytes": 26112
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "ko-a2-day19-s07",
+   "ko": "물 한 잔 주세요.",
+   "ar": "كوباية ميه لو سمحت",
+   "bytes": 14784
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "ko-a2-day19-s08",
+   "ko": "음식이 아주 맛있어요.",
+   "ar": "الأكل لذيذ جداً",
+   "bytes": 15744
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "ko-a2-day19-s09",
+   "ko": "계산서 주세요.",
+   "ar": "الحساب لو سمحت",
+   "bytes": 11904
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "ko-a2-day19-s10",
+   "ko": "같이 계산할까요?",
+   "ar": "نحاسب مع بعض؟",
+   "bytes": 12288
+  }
+ ]
+}
