@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 3,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "ko-a2-day03-s01",
+   "ko": "한국에 가 본 적이 있어요?",
+   "ar": "رُحت كوريا قبل كده؟",
+   "bytes": 19008
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "ko-a2-day03-s02",
+   "ko": "네, 작년에 갔어요.",
+   "ar": "أيوه، رُحت السنة اللي فاتت",
+   "bytes": 22272
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "ko-a2-day03-s03",
+   "ko": "어디에 갔어요?",
+   "ar": "رُحت فين؟",
+   "bytes": 12864
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "ko-a2-day03-s04",
+   "ko": "서울하고 부산에 갔어요.",
+   "ar": "رُحت سيول وبوسان",
+   "bytes": 16128
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "ko-a2-day03-s05",
+   "ko": "부산에서 바다를 봤어요.",
+   "ar": "شفت البحر في بوسان",
+   "bytes": 18048
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "ko-a2-day03-s06",
+   "ko": "음식이 아주 맛있었어요.",
+   "ar": "الأكل كان لذيذ جداً",
+   "bytes": 11904
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "ko-a2-day03-s07",
+   "ko": "사람들이 친절했어요.",
+   "ar": "الناس كانت طيبة",
+   "bytes": 13824
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "ko-a2-day03-s08",
+   "ko": "사진을 많이 찍었어요.",
+   "ar": "صورت صور كتير",
+   "bytes": 19392
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "ko-a2-day03-s09",
+   "ko": "또 가고 싶어요.",
+   "ar": "عايز أروح تاني",
+   "bytes": 12864
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "ko-a2-day03-s10",
+   "ko": "다음에는 제주도에 가고 싶어요.",
+   "ar": "المرة الجاية عايز أروح جيجو",
+   "bytes": 19008
+  }
+ ]
+}

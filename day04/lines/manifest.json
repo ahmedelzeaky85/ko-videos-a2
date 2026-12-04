@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "ko-a2-day04-s01",
+   "ko": "이거하고 저거 중에 뭐가 더 좋아요?",
+   "ar": "إيه الأحسن، ده ولا ده؟",
+   "bytes": 30144
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "ko-a2-day04-s02",
+   "ko": "이게 저거보다 커요.",
+   "ar": "ده أكبر من ده",
+   "bytes": 17088
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "ko-a2-day04-s03",
+   "ko": "저게 이거보다 싸요.",
+   "ar": "ده أرخص من ده",
+   "bytes": 14208
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "ko-a2-day04-s04",
+   "ko": "오늘이 어제보다 더 더워요.",
+   "ar": "النهارده أحر من امبارح",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "ko-a2-day04-s05",
+   "ko": "지하철이 버스보다 빨라요.",
+   "ar": "المترو أسرع من الأتوبيس",
+   "bytes": 23808
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "ko-a2-day04-s06",
+   "ko": "커피보다 차를 더 좋아해요.",
+   "ar": "بحب الشاي أكتر من القهوة",
+   "bytes": 21312
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "ko-a2-day04-s07",
+   "ko": "이 책이 저 책만큼 재미있어요.",
+   "ar": "الكتاب ده حلو زي ده",
+   "bytes": 24192
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "ko-a2-day04-s08",
+   "ko": "한국어가 영어보다 어려워요.",
+   "ar": "الكوري أصعب من الإنجليزي",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "ko-a2-day04-s09",
+   "ko": "제일 좋아하는 계절은 봄이에요.",
+   "ar": "أحب فصل عندي هو الربيع",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "ko-a2-day04-s10",
+   "ko": "오늘은 어제만큼 춥지 않아요.",
+   "ar": "النهارده مش برد زي امبارح",
+   "bytes": 20352
+  }
+ ]
+}
