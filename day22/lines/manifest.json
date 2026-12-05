@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "ko-a2-day22-s01",
+   "ko": "우리 친구가 될까요?",
+   "ar": "نبقى أصحاب؟",
+   "bytes": 14592
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "ko-a2-day22-s02",
+   "ko": "네, 좋아요.",
+   "ar": "أيوه، تمام",
+   "bytes": 12672
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "ko-a2-day22-s03",
+   "ko": "어디에서 왔어요?",
+   "ar": "إنت منين؟",
+   "bytes": 12672
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "ko-a2-day22-s04",
+   "ko": "저는 이집트에서 왔어요.",
+   "ar": "أنا من مصر",
+   "bytes": 17088
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "ko-a2-day22-s05",
+   "ko": "한국에 얼마나 있었어요?",
+   "ar": "قعدت في كوريا قد إيه؟",
+   "bytes": 19008
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "ko-a2-day22-s06",
+   "ko": "일 년쯤 있었어요.",
+   "ar": "حوالي سنة",
+   "bytes": 14784
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "ko-a2-day22-s07",
+   "ko": "연락처를 알려 줄 수 있어요?",
+   "ar": "ممكن تديني رقمك؟",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "ko-a2-day22-s08",
+   "ko": "물론이죠. 여기 제 번호예요.",
+   "ar": "طبعاً، ده رقمي",
+   "bytes": 24192
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "ko-a2-day22-s09",
+   "ko": "우리 자주 만나요.",
+   "ar": "نتقابل كتير",
+   "bytes": 18432
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "ko-a2-day22-s10",
+   "ko": "만나서 반가웠어요.",
+   "ar": "كنت مبسوط إني قابلتك",
+   "bytes": 15552
+  }
+ ]
+}

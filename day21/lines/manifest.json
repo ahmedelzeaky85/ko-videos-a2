@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "ko-a2-day21-s01",
+   "ko": "취미가 뭐예요?",
+   "ar": "هوايتك إيه؟",
+   "bytes": 21312
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "ko-a2-day21-s02",
+   "ko": "저는 사진 찍는 것을 좋아해요.",
+   "ar": "بحب أصور",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "ko-a2-day21-s03",
+   "ko": "주말마다 운동해요?",
+   "ar": "بتتمرن كل ويك إند؟",
+   "bytes": 26688
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "ko-a2-day21-s04",
+   "ko": "네, 수영을 해요.",
+   "ar": "أيوه، بعوم",
+   "bytes": 16128
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "ko-a2-day21-s05",
+   "ko": "저는 축구를 좋아해요.",
+   "ar": "بحب الكورة",
+   "bytes": 16512
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "ko-a2-day21-s06",
+   "ko": "얼마나 자주 해요?",
+   "ar": "بتلعب كام مرة؟",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "ko-a2-day21-s07",
+   "ko": "일주일에 두 번 해요.",
+   "ar": "مرتين في الأسبوع",
+   "bytes": 28224
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "ko-a2-day21-s08",
+   "ko": "같이 배우고 싶어요.",
+   "ar": "عايز أتعلم معاك",
+   "bytes": 12288
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "ko-a2-day21-s09",
+   "ko": "운동은 건강에 좋아요.",
+   "ar": "الرياضة مفيدة للصحة",
+   "bytes": 19968
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "ko-a2-day21-s10",
+   "ko": "저는 산책하는 것을 제일 좋아해요.",
+   "ar": "أنا بحب المشي أكتر حاجة",
+   "bytes": 18432
+  }
+ ]
+}
