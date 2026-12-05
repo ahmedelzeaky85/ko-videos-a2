@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "ko-a2-day27-s01",
+   "ko": "한국어에는 존댓말이 있어요.",
+   "ar": "في الكوري أسلوب تقدير",
+   "bytes": 25344
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "ko-a2-day27-s02",
+   "ko": "어른에게는 존댓말을 써요.",
+   "ar": "مع الكبار بنستخدم أسلوب التقدير",
+   "bytes": 21504
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "ko-a2-day27-s03",
+   "ko": "친구에게는 반말을 써요.",
+   "ar": "مع الأصحاب بنتكلم عادي",
+   "bytes": 19584
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "ko-a2-day27-s04",
+   "ko": "처음 만나면 존댓말을 쓰세요.",
+   "ar": "أول مرة تتقابل استخدم أسلوب التقدير",
+   "bytes": 22464
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "ko-a2-day27-s05",
+   "ko": "나이가 많으면 존댓말을 써요.",
+   "ar": "لو أكبر منك استخدم التقدير",
+   "bytes": 21504
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "ko-a2-day27-s06",
+   "ko": "친해지면 반말을 해도 돼요.",
+   "ar": "لو قربتوا ينفع تتكلم عادي",
+   "bytes": 20544
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "ko-a2-day27-s07",
+   "ko": "먹었어요? 는 존댓말이에요.",
+   "ar": "أكلت؟ دي بأسلوب التقدير",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "ko-a2-day27-s08",
+   "ko": "먹었어? 는 반말이에요.",
+   "ar": "أكلت؟ دي بالعادي",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "ko-a2-day27-s09",
+   "ko": "말투를 조심하세요.",
+   "ar": "خلي بالك من طريقة الكلام",
+   "bytes": 13632
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "ko-a2-day27-s10",
+   "ko": "한국 사람들은 이걸 중요하게 생각해요.",
+   "ar": "الكوريين بيهتموا بالحاجة دي",
+   "bytes": 27264
+  }
+ ]
+}
