@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ko-a2-day23-s01",
+   "ko": "무슨 문제가 있어요?",
+   "ar": "في إيه مشكلة؟",
+   "bytes": 14208
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ko-a2-day23-s02",
+   "ko": "인터넷이 안 돼요.",
+   "ar": "النت مش شغال",
+   "bytes": 13248
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ko-a2-day23-s03",
+   "ko": "언제부터 안 됐어요?",
+   "ar": "مش شغال من إمتى؟",
+   "bytes": 17664
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ko-a2-day23-s04",
+   "ko": "한 시간 전부터 안 돼요.",
+   "ar": "من ساعة",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ko-a2-day23-s05",
+   "ko": "다시 시작해 보세요.",
+   "ar": "جرب تشغله تاني",
+   "bytes": 14592
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ko-a2-day23-s06",
+   "ko": "해 봤는데 안 돼요.",
+   "ar": "جربت بس مش شغال",
+   "bytes": 18624
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ko-a2-day23-s07",
+   "ko": "제가 도와드릴게요.",
+   "ar": "أنا هساعدك",
+   "bytes": 14592
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ko-a2-day23-s08",
+   "ko": "이제 됐어요. 감사합니다.",
+   "ar": "دلوقتي شغال. شكراً",
+   "bytes": 17472
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ko-a2-day23-s09",
+   "ko": "다음에 또 문제가 있으면 말해 주세요.",
+   "ar": "لو حصلت مشكلة تانية قولي",
+   "bytes": 28224
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ko-a2-day23-s10",
+   "ko": "문제가 해결됐어요.",
+   "ar": "المشكلة اتحلت",
+   "bytes": 14592
+  }
+ ]
+}

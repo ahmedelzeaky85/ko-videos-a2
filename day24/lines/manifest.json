@@ -1,0 +1,168 @@
+{
+ "level": "a2",
+ "day": 24,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "ko-a2-day24-s01",
+   "ko": "오랜만이에요! 잘 지냈어요?",
+   "ar": "بقالنا كتير! إزيك؟",
+   "bytes": 23424
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "ko-a2-day24-s02",
+   "ko": "정말 오랜만이에요. 잘 지냈어요.",
+   "ar": "بجد بقالنا كتير. أنا كويس",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "ko-a2-day24-s03",
+   "ko": "요즘 어디에서 지내요?",
+   "ar": "اليومين دول ساكن فين؟",
+   "bytes": 16704
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "ko-a2-day24-s04",
+   "ko": "이사해서 지금 강남에 살아요.",
+   "ar": "نقلت، دلوقتي ساكن في كانجنام",
+   "bytes": 21312
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "ko-a2-day24-s05",
+   "ko": "그래요? 회사가 가까워요?",
+   "ar": "بجد؟ الشركة قريبة؟",
+   "bytes": 22464
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "ko-a2-day24-s06",
+   "ko": "네, 걸어서 십오 분이에요.",
+   "ar": "أيوه، ربع ساعة مشي",
+   "bytes": 23232
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "ko-a2-day24-s07",
+   "ko": "일은 어때요?",
+   "ar": "الشغل إيه أخباره؟",
+   "bytes": 11712
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "ko-a2-day24-s08",
+   "ko": "바빠요. 그런데 재미있어요.",
+   "ar": "مشغول. بس ممتع",
+   "bytes": 23808
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "ko-a2-day24-s09",
+   "ko": "결혼했어요?",
+   "ar": "اتجوزت؟",
+   "bytes": 10944
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "ko-a2-day24-s10",
+   "ko": "아니요, 아직 안 했어요.",
+   "ar": "لأ، لسه",
+   "bytes": 16704
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "ko-a2-day24-s11",
+   "ko": "저는 작년에 결혼했어요.",
+   "ar": "أنا اتجوزت السنة اللي فاتت",
+   "bytes": 21312
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "ko-a2-day24-s12",
+   "ko": "축하해요! 정말 좋겠어요.",
+   "ar": "مبروك! حلو جداً",
+   "bytes": 21888
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "ko-a2-day24-s13",
+   "ko": "우리 자주 만나요.",
+   "ar": "نتقابل كتير",
+   "bytes": 16128
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "ko-a2-day24-s14",
+   "ko": "좋아요. 다음 주에 시간 있어요?",
+   "ar": "حلو. عندك وقت الأسبوع الجاي؟",
+   "bytes": 23808
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "ko-a2-day24-s15",
+   "ko": "수요일 저녁은 괜찮아요.",
+   "ar": "الأربع بالليل تمام",
+   "bytes": 18432
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "ko-a2-day24-s16",
+   "ko": "그럼 수요일에 만나요.",
+   "ar": "طيب نتقابل الأربع",
+   "bytes": 15168
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "ko-a2-day24-s17",
+   "ko": "어디에서 만날까요?",
+   "ar": "نتقابل فين؟",
+   "bytes": 14208
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "ko-a2-day24-s18",
+   "ko": "예전에 자주 가던 식당 어때요?",
+   "ar": "المطعم اللي كنا بنروحه زمان إيه رأيك؟",
+   "bytes": 18624
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "ko-a2-day24-s19",
+   "ko": "좋아요. 그때 봐요!",
+   "ar": "حلو. نشوفك وقتها!",
+   "bytes": 16128
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "ko-a2-day24-s20",
+   "ko": "네, 연락할게요.",
+   "ar": "أيوه، هكلمك",
+   "bytes": 15552
+  }
+ ]
+}
