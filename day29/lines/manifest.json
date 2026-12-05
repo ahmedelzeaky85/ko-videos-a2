@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "ko-a2-day29-s01",
+   "ko": "지금까지 많이 배웠어요.",
+   "ar": "اتعلمنا كتير لحد دلوقتي",
+   "bytes": 27264
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "ko-a2-day29-s02",
+   "ko": "다시 한번 복습해 봐요.",
+   "ar": "خلينا نراجع تاني",
+   "bytes": 18432
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "ko-a2-day29-s03",
+   "ko": "과거 시제를 기억해요?",
+   "ar": "فاكر الماضي؟",
+   "bytes": 15744
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "ko-a2-day29-s04",
+   "ko": "어제 뭐 했어요?",
+   "ar": "عملت إيه امبارح؟",
+   "bytes": 12864
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "ko-a2-day29-s05",
+   "ko": "저는 친구를 만났어요.",
+   "ar": "أنا قابلت صاحبي",
+   "bytes": 13632
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "ko-a2-day29-s06",
+   "ko": "비교하는 말도 배웠어요.",
+   "ar": "اتعلمنا كمان المقارنة",
+   "bytes": 14592
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "ko-a2-day29-s07",
+   "ko": "이게 저거보다 좋아요.",
+   "ar": "ده أحسن من ده",
+   "bytes": 14784
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "ko-a2-day29-s08",
+   "ko": "부탁하는 말도 알아요.",
+   "ar": "عارف كمان إزاي تطلب",
+   "bytes": 29952
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "ko-a2-day29-s09",
+   "ko": "도와주시겠어요?",
+   "ar": "ممكن تساعدني؟",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "ko-a2-day29-s10",
+   "ko": "이제 자신 있어요.",
+   "ar": "دلوقتي واثق في نفسي",
+   "bytes": 28224
+  }
+ ]
+}
