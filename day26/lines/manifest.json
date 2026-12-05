@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "ko-a2-day26-s01",
+   "ko": "꿈이 뭐예요?",
+   "ar": "حلمك إيه؟",
+   "bytes": 11328
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "ko-a2-day26-s02",
+   "ko": "한국에서 일하고 싶어요.",
+   "ar": "عايز أشتغل في كوريا",
+   "bytes": 19008
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "ko-a2-day26-s03",
+   "ko": "그러려면 한국어를 잘해야 해요.",
+   "ar": "عشان كده لازم الكوري بتاعي يبقى كويس",
+   "bytes": 22848
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "ko-a2-day26-s04",
+   "ko": "매일 공부하고 있어요.",
+   "ar": "بذاكر كل يوم",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "ko-a2-day26-s05",
+   "ko": "올해 목표가 뭐예요?",
+   "ar": "هدفك السنة دي إيه؟",
+   "bytes": 14208
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "ko-a2-day26-s06",
+   "ko": "시험에 합격하고 싶어요.",
+   "ar": "عايز أنجح في الامتحان",
+   "bytes": 15744
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "ko-a2-day26-s07",
+   "ko": "언제 시험이에요?",
+   "ar": "الامتحان إمتى؟",
+   "bytes": 12672
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "ko-a2-day26-s08",
+   "ko": "다음 달에 있어요.",
+   "ar": "الشهر الجاي",
+   "bytes": 13824
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "ko-a2-day26-s09",
+   "ko": "응원할게요!",
+   "ar": "هشجعك!",
+   "bytes": 10944
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "ko-a2-day26-s10",
+   "ko": "꼭 이루고 싶어요.",
+   "ar": "عايز أحققه أكيد",
+   "bytes": 25728
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "ko-a2-day25-s01",
+   "ko": "오늘 뉴스 들었어요?",
+   "ar": "سمعت الأخبار النهارده؟",
+   "bytes": 13824
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "ko-a2-day25-s02",
+   "ko": "아니요, 무슨 일이에요?",
+   "ar": "لأ، في إيه؟",
+   "bytes": 19968
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "ko-a2-day25-s03",
+   "ko": "새 지하철 노선이 생겼어요.",
+   "ar": "في خط مترو جديد",
+   "bytes": 19392
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "ko-a2-day25-s04",
+   "ko": "정말요? 좋은 소식이네요.",
+   "ar": "بجد؟ ده خبر حلو",
+   "bytes": 23232
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "ko-a2-day25-s05",
+   "ko": "요즘 물가가 많이 올랐어요.",
+   "ar": "الأسعار غليت كتير اليومين دول",
+   "bytes": 18048
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "ko-a2-day25-s06",
+   "ko": "그래서 생활이 힘들어요.",
+   "ar": "عشان كده العيشة صعبة",
+   "bytes": 58752
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "ko-a2-day25-s07",
+   "ko": "뉴스를 자주 봐요?",
+   "ar": "بتتابع الأخبار كتير؟",
+   "bytes": 14784
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "ko-a2-day25-s08",
+   "ko": "아침마다 봐요.",
+   "ar": "كل صبح",
+   "bytes": 13248
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "ko-a2-day25-s09",
+   "ko": "신문보다 인터넷으로 봐요.",
+   "ar": "بتفرج على النت أكتر من الجرانين",
+   "bytes": 19584
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "ko-a2-day25-s10",
+   "ko": "사회 문제에 관심이 많아요.",
+   "ar": "مهتم بمشاكل المجتمع",
+   "bytes": 19392
+  }
+ ]
+}
